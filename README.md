@@ -1,50 +1,57 @@
 # 👋 Olá, eu sou o Bruno!
 
-🎂 21 anos  
-💻 Desenvolvedor **Junior Full Stack**  
-🚀 Sempre aprendendo e evoluindo no mundo da programação  
+🎓 Estudante de **Engenharia de Software (Unifran). Previsão de formação: 12/2029**
+💻 Desenvolvedor em formação
+🚀 Construindo projetos e evoluindo um código de cada vez
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+## 🛠️ Tecnologias que estou estudando
 
-- 🌐 **HTML**
-- 🎨 **CSS**
-- ⚙️ **JavaScript**
+* 🌐 **HTML & CSS**
+* ⚙️ **JavaScript**
+* 🐍 **Python**
+* 🗄️ **SQL**
 
 ---
 
 ## 📚 Sobre mim
 
-Sou um desenvolvedor em início de carreira, apaixonado por tecnologia e desenvolvimento web.  
-Gosto de aprender coisas novas, encarar desafios e transformar ideias em código.
+Sou estudante de Engenharia de Software e estou construindo minha jornada na área de desenvolvimento.
 
-Atualmente focado em evoluir como **Full Stack Developer**, fortalecendo minhas bases e explorando novas tecnologias.
+Atualmente, estou focado em fortalecer minha base de programação, criar projetos próprios e transformar o que aprendo nos estudos em aplicações reais.
 
----
-
-## 📈 Objetivos
-
-- Aprimorar minhas habilidades em JavaScript
-- Aprender frameworks modernos
-- Contribuir para projetos reais
-- Evoluir profissionalmente na área de desenvolvimento
+Ainda estou no começo da minha jornada, mas estou constantemente evoluindo e adicionando novos projetos ao meu portfólio. 🚀
 
 ---
 
-⭐ Se curtir algum projeto, não esquece de deixar uma estrela!
+## 🎯 Atualmente
 
-<!--
-**BrunoCantarino/BrunoCantarino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* 📖 Estudando Engenharia de Software
+* 🐍 Aprimorando meus conhecimentos em Python
+* ⚙️ Estudando JavaScript e desenvolvimento web
+* 🧩 Criando projetos para praticar
+* 🌱 Aprendendo sobre desenvolvimento Front-end e Back-end
+* 💼 Buscando minha primeira oportunidade na área de tecnologia
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Objetivos
+
+* Construir projetos cada vez mais completos
+* Desenvolver uma boa base em desenvolvimento web
+* Aprender e trabalhar com tecnologias modernas
+* Contribuir para projetos reais
+* Conseguir minha primeira experiência profissional como desenvolvedor
+
+---
+
+## 📌 Projetos
+
+Aqui você encontrará alguns dos projetos que estou desenvolvendo durante minha jornada de aprendizado.
+
+Cada projeto representa uma etapa do meu aprendizado, desde pequenos exercícios até aplicações mais completas.
+
+---
+
+⭐ **Se algum projeto for útil ou interessante para você, fique à vontade para deixar uma estrela!**
